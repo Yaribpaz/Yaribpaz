@@ -1,8 +1,10 @@
+
 ## Hi I'm Yaritza ✨
 
 - 🔭 Software Engineer at Bank of America</br>
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/yaritza-bustamante/)</br>
 - 😄 Pronouns: She/her</br>
+- 💻 Portfolio: [Portfolio](https://yaritza-portfolio.vercel.app/)</br>
 
 
 
